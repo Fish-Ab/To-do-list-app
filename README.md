@@ -17,6 +17,6 @@ A simple Flutter todo app. Todos stay in memory while the app is open.
 
 ## AI use
 
-AI assistance was used for the more complex parts of the app, including named-route navigation, adding and editing todos, and choosing an optional due date with Flutter's date picker. The AI also helped simplify the interface and update the documentation.
+AI assistance was used for named-route navigation, adding and editing todos, and choosing an optional due date. These parts involve more Flutter setup, so AI helped implement them while keeping the app small and easy to follow.
 
-The widget test in `test/widget_test.dart` was created with AI assistance and updated to match the app's empty-list screen.
+The widget test in `test/widget_test.dart` was created by AI and checks that the sample todos appear.
